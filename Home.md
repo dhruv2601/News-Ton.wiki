@@ -4,7 +4,7 @@ DOWNLOAD THE APP AT :
 
 https://play.google.com/store/apps/details?id=dhruv.newsfeed
 
-Always want to get updated on what's going on around you? News Feed is here for you !! Install and enjoy countless features
+>>>Always want to get updated on what's going on around you? News Feed is here for you !! Install and enjoy countless features
 
 • Topic Wise Distribution – Topics are distributed for your different interest from TopStories to Entertainment to Politics and what not...
 
